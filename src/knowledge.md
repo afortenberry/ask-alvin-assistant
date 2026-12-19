@@ -8,6 +8,12 @@
 - Known for being a trusted technical advisor: 98%+ client satisfaction in his current role and 97% at iVision.
 - Combines hands-on AWS, Terraform, PowerShell, Python and security skills with stakeholder management and customer success.
 
+## Learning track record (evidence he picks up new technology quickly)
+- Earned the AWS Certified Solutions Architect – Associate (2026) and CompTIA Security+ (2024) while working full time.
+- Learned Terraform, Amazon Lex, Amazon Rekognition and Amazon Bedrock, and built and deployed four working AWS projects with them.
+- Moved from network support to cloud engineering to consulting to technical account management, ramping up in each new role.
+- Leads AI platform implementations in his current role, applying new technology for enterprise customers.
+
 ## Certifications
 - AWS Certified Solutions Architect – Associate (2026)
 - CompTIA Security+ (2024)
