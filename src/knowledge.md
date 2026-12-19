@@ -8,9 +8,20 @@
 - Known for being a trusted technical advisor: 98%+ client satisfaction in his current role and 97% at iVision.
 - Combines hands-on AWS, Terraform, PowerShell, Python and security skills with stakeholder management and customer success.
 
+## Core AWS services he has worked with hands-on
+- Compute and scaling: Amazon EC2 (administered for 7 years; led a 200+ instance migration between accounts), EBS volumes and snapshots, Elastic Load Balancing, Auto Scaling, AWS Lambda.
+- Storage and databases: Amazon S3, EBS, Amazon DynamoDB.
+- Networking and content delivery: Amazon VPC, security groups and NACLs, Route 53, CloudFront.
+- Security and identity: IAM (least-privilege roles and policies, OIDC federation), AWS Certificate Manager.
+- Monitoring and management: Amazon CloudWatch (monitoring, alarms, logs), cost and health assessments, rightsizing.
+- Migration: AWS Application Migration Service (MGN).
+- Application integration: Amazon API Gateway.
+- AI/ML: Amazon Bedrock, Amazon Lex, Amazon Rekognition.
+- Non-AWS tools he uses with AWS: Terraform, Terraformer, GitHub Actions, N2WS, CloudCheckr, PowerShell, Python.
+
 ## Learning track record (evidence he picks up new technology quickly)
 - Earned the AWS Certified Solutions Architect – Associate (2026) and CompTIA Security+ (2024) while working full time.
-- Learned Terraform, Amazon Lex, Amazon Rekognition and Amazon Bedrock, and built and deployed four working AWS projects with them.
+- Built and deployed four working AWS projects using Lambda, API Gateway, DynamoDB, S3, CloudFront, Route 53, IAM, Amazon Lex, Amazon Rekognition and Amazon Bedrock, all defined as code with Terraform (a HashiCorp tool, not an AWS service).
 - Moved from network support to cloud engineering to consulting to technical account management, ramping up in each new role.
 - Leads AI platform implementations in his current role, applying new technology for enterprise customers.
 
